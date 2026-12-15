@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест формулировок: модуль ЭДО для 1С</title>
+<meta name="claude:search" content="Страница для интервью: респондент листает экраны и сравнивает два варианта текста о модуле электронного документооборота для 1С. Листать можно кнопками Назад и Далее. Похоже на A/B-тест формулировок или прототип опроса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#ffffff,#1f2023);--ink:light-dark(#111214,#eceef0);--mute:light-dark(#5b5e63,#a3a7ad);--line:light-dark(#d3d5d9,#34363a);--acc:#ff4f00;--accbg:light-dark(#fff0e8,#3a1f12);--mark:light-dark(#ffe08a,#6b5310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:600;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{max-width:1240px;margin:0 auto;padding:20px 16px 120px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:14px;margin-bottom:20px}
+.intro{background:var(--card);border-radius:18px;padding:clamp(24px,5vw,56px);max-width:760px}
+.intro h1{font-size:clamp(30px,5vw,46px);margin-bottom:20px}
+.intro p{margin:0 0 14px;max-width:62ch}
+.intro .k{color:var(--mute);font-size:15px}
+.scr h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px}
+.hint{color:var(--mute);font-size:16px;margin:0 0 20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+@media(max-width:700px){.pair{grid-template-columns:1fr}}
+.v{background:var(--card);border-radius:18px;padding:28px 30px}
+.tag{display:inline-block;font-size:14px;color:var(--mute);margin-bottom:12px}
+.ph{margin:0 0 10px;line-height:1.5}
+.ph.h{font-size:clamp(21px,2.6vw,26px);font-weight:600;line-height:1.2;margin-bottom:12px}
+.ph.li{padding-left:24px;position:relative}
+.ph.li::before{content:"";position:absolute;left:8px;top:.85em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.ph.q{font-style:italic}
+.ph b{font-weight:600}
+.who{color:var(--mute);font-size:15px;margin:4px 0 0}
+.end{background:var(--card);border-radius:18px;padding:clamp(24px,5vw,56px);max-width:760px}
+.end h1{font-size:clamp(28px,4.4vw,42px);margin-bottom:18px}
+.end p{margin:0 0 12px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+nav div{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px}
+nav button{min-height:48px;padding:0 22px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px}
+nav #nx{background:var(--ink);color:var(--bg);border-color:var(--ink);margin-left:auto}
+nav button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dots span{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dots span.on{background:var(--acc)}
+</style>
+<main>
+<div class="top"><span id="st">Тест формулировок</span><span id="lk"></span></div>
+<div id="app"><noscript><p>Откройте этот файл в браузере: Chrome, Яндекс Браузер, Edge или Safari.</p></noscript></div>
+</main>
+<nav><div><button id="bk" type="button">Назад</button><div class="dots" id="dt"></div><button id="nx" type="button">Далее</button></div></nav>
+<script>
+{
+const A=[
+[["h","Электронный документооборот в 1С"],["p","Работайте с Диадоком в привычном интерфейсе 1С. Создавайте, подписывайте, отправляйте и получайте документы без переключения между системами и ручного переноса данных."]],
+[["h","Упростите работу с электронными документами"],["li","<b>Отправляйте документы из 1С.</b> УПД, счета-фактуры, накладные и акты — непосредственно из 1С."],["li","<b>Массово подписывайте и отправляйте документы.</b>"],["li","<b>Настраивайте регламентные задания.</b> Повторяющиеся операции выполняются по расписанию."],["li","<b>Работайте с маркировкой.</b> Просматривайте, переносите, храните и выводите из оборота коды маркировки в 1С."],["li","<b>Настройте модуль под задачи бизнеса с помощью плагинов.</b>"]],
+[["h","Меньше ошибок и рисков"],["li","<b>Снижайте ошибки ручного ввода.</b> Модуль помогает переносить данные между Диадоком и 1С без повторного ручного ввода."],["li","<b>Снижайте риски штрафов.</b> Минимизируйте расхождения с контрагентами и уменьшите количество требований от ФНС."],["li","<b>Всегда актуальная версия.</b> Обновления устанавливаются автоматически с учетом изменений законодательства."]],
+[["h","Быстрая настройка и привычный интерфейс"],["li","Подключение к типовой конфигурации 1С занимает до 5 минут"],["li","Не требует специальных знаний"],["li","Установщик сам подберет подходящий вариант для вашей версии 1С"]],
+[["h","Отзывы клиентов"],["q","Благодаря типовому интеграционному модулю для 1С внедрение Диадока прошло для нас совершенно безболезненно. В компании не пришлось изменять и перестраивать внутренние процессы, это большой плюс для нас."],["w","Анастасия Коротаева, ведущий бухгалтер сервисного подразделения ASUS"]]
+];
+const B=[
+[["h","Документы уходят вовремя и без ошибок"],["p","Вся ответственность за документы лежит на бухгалтерии. Модуль снимает рутину и риск ошибок: документы формируются из данных 1С и уходят без ручного ввода. Остаётся время на более важные задачи."]],
+[["h","Упростите работу с электронными документами"],["li","<b>Отправляйте документы прямо из 1С.</b> Не нужно переключаться между окнами и открывать Диадок."],["li","<b>Получайте входящие документы в 1С.</b> Без скачивания и ручной загрузки."],["li","<b>Номенклатура заводится из данных поставщика.</b> Новые позиции — сразу при загрузке входящих."],["li","<b>Подписывайте и отправляйте пакетом.</b> Сразу несколько документов, а не по одному."],["li","<b>Работайте с маркировкой в 1С.</b> Передавайте коды и выводите их из оборота."]],
+[["h","Меньше ошибок и рисков"],["li","<b>Без ошибок ручного ввода.</b> Данные в документах совпадают с 1С — не придётся переделывать документы из-за опечаток."],["li","<b>Меньше требований от ФНС.</b> Номер и дата счёта-фактуры совпадают у вас и у контрагента — не придётся давать пояснения и корректировать НДС."],["li","<b>Счета-фактуры и УПД — сразу в нужном формате.</b> Модуль формирует их в формализованном виде, который требуется для вычета НДС."]],
+[["h","Быстрая настройка и привычный интерфейс"],["li","Разбираться в настройках не придётся — модуль работает с типовой 1С сразу"],["li","Поддержка — на весь срок лицензии"],["li","Установку и настройку можно заказать у специалистов Диадока"]],
+[["h","Отзывы бухгалтеров"],["q","Я спокойно знаю, что сделаю всё, что мне надо, прямо в 1С. Никаких дополнительных манипуляций."],["q","Всё стало укладываться в рабочее время. А раньше бывало, что приходилось сидеть сутками."],["w","Елена, главный бухгалтер компании оптовой торговли автозапчастями"]]
+];
+const T=["Главное обещание","Что умеет модуль","Ошибки и риски","Подключение","Что говорят клиенты"];
+const N=T.length+2;
+let i=0;
+const link=1;
+document.getElementById("lk").textContent="Версия "+link;
+const order=s=>((s%2===0)===(link===1))?[A,B]:[B,A];
+const app=document.getElementById("app"),bk=document.getElementById("bk"),nx=document.getElementById("nx"),dt=document.getElementById("dt");
+const ph=it=>it[0]==="w"?`<p class="who">— ${it[1]}</p>`:`<p class="ph ${it[0]}">${it[0]==="q"?"«"+it[1]+"»":it[1]}</p>`;
+const card=(s,c)=>`<div class="v"><span class="tag">Вариант ${c+1}</span>${order(s)[c][s].map(ph).join("")}</div>`;
+function draw(){
+if(i===0){app.innerHTML=`<section class="intro"><h1>Представьте, что вы впервые зашли на сайт модуля Диадока для 1С и решаете, покупать ли его или нет</h1><p>На каждом экране — два варианта описания модуля. Расскажите, какой из вариантов описания вам больше нравится и почему.</p></section>`}
+else if(i===N-1){app.innerHTML=`<section class="end"><h1>Большое спасибо!</h1></section>`}
+else{const s=i-1;app.innerHTML=`<section class="scr" data-s="${s}"><h2>${T[s]}</h2><p class="hint">Прочитайте оба варианта и выберите наиболее привлекательный.</p><div class="pair">${card(s,0)}${card(s,1)}</div></section>`}
+document.getElementById("st").textContent=i===0?"Тест формулировок":i===N-1?"":`Экран ${i} из ${T.length}`;
+bk.disabled=i===0;nx.disabled=i===N-1;nx.textContent=i===0?"Начать":"Далее";
+dt.innerHTML=Array.from({length:N},(_,k)=>`<span class="${k===i?"on":""}"></span>`).join("");
+window.scrollTo(0,0);
+}
+bk.addEventListener("click",()=>{if(i>0){i--;draw()}});
+nx.addEventListener("click",()=>{if(i<N-1){i++;draw()}});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"&&i<N-1){i++;draw()}if(e.key==="ArrowLeft"&&i>0){i--;draw()}});
+draw();
+}
+</script>
+</body>
+</html>
